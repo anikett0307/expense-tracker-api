@@ -50,3 +50,13 @@ def calculate_total(category: str | None = None):
         "category": category,
         "total": total,
     }
+def delete_expense(expense_id: str):
+    expenses = load_expenses()
+
+    for expense in expenses:
+        if expense["id"] == expense_id:
+            expenses.remove(expense)
+            save_expenses(expenses)
+            return True
+
+    return False

@@ -1,4 +1,4 @@
-from fastapi import APIRouter, Query
+from fastapi import APIRouter, HTTPException, Query
 
 from src.schemas.expense_schema import ExpenseCreate
 from src.services.expense_service import (
@@ -6,6 +6,7 @@ from src.services.expense_service import (
     get_all_expenses,
     get_expenses_by_category,
     calculate_total,
+    delete_expense,
 )
 
 router = APIRouter(
@@ -45,4 +46,19 @@ def expense_summary(category: str | None = Query(default=None)):
     return {
         "success": True,
         "data": summary,
+    }
+
+@router.delete("/{expense_id}")
+def remove_expense(expense_id: str):
+    deleted = delete_expense(expense_id)
+
+    if not deleted:
+        raise HTTPException(
+            status_code=404,
+            detail="Expense not found"
+        )
+
+    return {
+        "success": True,
+        "message": "Expense deleted successfully"
     }
