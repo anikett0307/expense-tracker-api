@@ -19,7 +19,7 @@ I used ChatGPT to help with:
 
 ---
 
-## 2. What did I validate, test, or change?
+## 2. What did I validate, test, or change? 
 
 I personally:
 
