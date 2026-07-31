@@ -1,1 +1,9 @@
-[]
+[
+    {
+        "id": "ef53acef-0404-4189-9295-99875e40be23",
+        "title": "Pizza",
+        "amount": 450.0,
+        "category": "Food",
+        "date": "2026-07-31"
+    }
+]
