@@ -1,1 +1,16 @@
-[]
+[
+    {
+        "id": "c778d7ce-4105-4a7d-98a9-ae7488268ef4",
+        "title": "Pizza",
+        "amount": 450.0,
+        "category": "Food",
+        "date": "2026-07-31"
+    },
+    {
+        "id": "5941cd28-2cad-40b2-aa07-8d9e40062371",
+        "title": "Pizza",
+        "amount": 450.0,
+        "category": "Food",
+        "date": "2026-07-31"
+    }
+]
